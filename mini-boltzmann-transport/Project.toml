@@ -1,0 +1,4 @@
+name = "mini-boltzmann-transport"
+uuid = "38560c3b-b072-f65a-a5cb-6fab6b848222"
+authors = ["nano-everything"]
+version = "0.1.0"
